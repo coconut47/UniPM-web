@@ -1,0 +1,77 @@
+@import './base.css';
+
+/* Global styles */
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Table styling */
+.el-table {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.el-table .el-table__row:hover > td {
+  background-color: #F5F7FA;
+}
+
+/* Tag styling */
+.el-tag {
+  border-radius: 12px;
+  padding: 0 10px;
+  font-weight: 500;
+}
+
+/* Progress bar */
+.el-progress-bar__outer {
+  border-radius: 10px;
+  background-color: #EBEEF5;
+}
+
+.el-progress-bar__inner {
+  border-radius: 10px;
+}
+
+/* Stat card accent borders */
+.card-accent-blue {
+  border-left: 4px solid var(--color-primary);
+}
+
+.card-accent-green {
+  border-left: 4px solid var(--color-success);
+}
+
+.card-accent-orange {
+  border-left: 4px solid var(--color-warning);
+}
+
+.card-accent-red {
+  border-left: 4px solid var(--color-danger);
+}
+
+/* Table card wrapper */
+.table-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .el-aside {
+    width: 64px !important;
+  }
+
+  .el-menu-item span,
+  .el-sub-menu__title span {
+    display: none;
+  }
+}
